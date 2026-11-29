@@ -155,7 +155,7 @@ latest_posts:
 
 <section class="home-section-card" markdown="1" aria-labelledby="technical-reports">
 
-## Technical Report & Interesting Project {#technical-reports}
+## Technical Reports & Interesting Projects {#technical-reports}
 
 {% include technical_reports.liquid %}
 

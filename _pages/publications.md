@@ -18,6 +18,6 @@ nav_order: 2
 
 </div>
 
-## Technical Report & Interesting Project {#technical-reports}
+## Technical Reports & Interesting Projects {#technical-reports}
 
 {% include technical_reports.liquid %}
