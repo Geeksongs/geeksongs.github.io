@@ -1,2 +1,9 @@
 User-agent: *
+Allow: /$
+Allow: /publications/$
+Allow: /papers/pythagorean/
+Allow: /papers/square-rado/
+Allow: /sitemap.xml$
 Disallow: /
+
+Sitemap: https://geeksongs.github.io/sitemap.xml
