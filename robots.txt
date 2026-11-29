@@ -2,4 +2,11 @@
 permalink: /robots.txt
 ---
 User-agent: *
+Allow: /$
+Allow: /publications/$
+Allow: /papers/pythagorean/
+Allow: /papers/square-rado/
+Allow: /sitemap.xml$
 Disallow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

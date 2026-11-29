@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+discover_papers: true
 subtitle:
 
 selected_papers: false
@@ -149,6 +150,14 @@ latest_posts:
 ### Popular Book
 
 **Learn Android Development from Scratch (Chinese Edition)** · Python Song (sole author) · Mechanical Industry Press, 2022. A **best-selling** title that **ranked 9th globally** on the Programmers' Frequently-Read Books List on JD.com.
+
+</section>
+
+<section class="home-section-card" markdown="1" aria-labelledby="technical-reports">
+
+## Technical Report & Interesting Project {#technical-reports}
+
+{% include technical_reports.liquid %}
 
 </section>
 

@@ -1,6 +1,7 @@
 ---
 layout: page
 permalink: /publications/
+discover_papers: true
 title: publications
 description: Published papers, preprints, and manuscripts in preparation.
 nav: true
@@ -16,3 +17,7 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+## Technical Report & Interesting Project {#technical-reports}
+
+{% include technical_reports.liquid %}

@@ -1,0 +1,26 @@
+{% assign technical_reports = site.pages | where: 'layout', 'paper' | sort: 'title' | reverse %}
+{% for report in technical_reports %}
+  <article class="row align-items-center mb-4">
+    <div class="col-sm-4 col-md-3 mb-2 mb-sm-0">
+      <img
+        class="img-fluid rounded border"
+        src="{{ report.preview | relative_url }}"
+        alt="{{ report.preview_alt | escape }}"
+        width="800"
+        height="500"
+        loading="lazy"
+      >
+    </div>
+    <div class="col-sm-8 col-md-9">
+      <h3 class="h5 mb-1">
+        <a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a>
+      </h3>
+      <p class="small mb-1">{{ report.citation.authors | map: 'name' | join: ', ' | escape }} · {{ report.citation.date | date: '%Y' }} · Preprint</p>
+      <p class="mb-2">{{ report.description | escape }}</p>
+      <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.pdf | relative_url }}" aria-label="Read PDF of {{ report.title | escape }}"
+        >PDF</a
+      >
+      <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.zenodo }}">Zenodo</a>
+    </div>
+  </article>
+{% endfor %}
