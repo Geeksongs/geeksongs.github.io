@@ -85,7 +85,7 @@ latest_posts:
       <div class="stat-panel"><i class="fa-solid fa-flask stat-icon" aria-hidden="true"></i><span class="stat-big">AI for Science</span></div>
       <div class="card-body">
         <div class="card-head"><strong class="research-key area-label">I Broke the World Record</strong></div>
-        <p>In my work on AI-driven scientific discovery, I <strong class="research-key">surpassed the 10-million world record</strong> that CMU professor Marijn J. H. Heule helped set for the three-color Pythagorean triples problem, reaching 25 million. I also produced a <strong class="research-key">first proof</strong> for a notoriously hard open problem in number theory.</p>
+        <p>In my work on AI-driven scientific discovery, I <strong class="research-key">surpassed the 10-million world record</strong> that CMU professor Marijn Heule helped set for the three-color Pythagorean triples problem, reaching 25 million. I also produced a <strong class="research-key">first proof</strong> for a notoriously hard open problem in number theory.</p>
       </div>
     </article>
 
