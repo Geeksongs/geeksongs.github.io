@@ -1,0 +1,13 @@
+{%- capture site_author -%}
+  {{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}
+{%- endcapture -%}
+{%- for author in include.authors -%}
+  {%- unless forloop.first %}, {% endunless -%}
+  {%- if author.name == site_author -%}
+    <strong class="publication-self">{{ author.name | escape }}</strong>
+  {%- else -%}
+    {{ author.name | escape }}
+  {%- endif -%}
+  {%- if forloop.length == 1 %} (Sole Author){% endif -%}
+  {%- if include.show_institutions and author.institution %} · {{ author.institution | escape }}{% endif -%}
+{%- endfor -%}
