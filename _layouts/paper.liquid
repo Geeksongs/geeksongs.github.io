@@ -20,7 +20,11 @@ layout: default
     <p>{{ page.citation.abstract | escape }}</p>
   </section>
   <p>
-    <a href="{{ page.citation.pdf | relative_url }}">Download full paper (PDF)</a> · <a href="{{ page.citation.zenodo }}">Zenodo record</a> · DOI
+    <a href="{{ page.citation.pdf | relative_url }}">Download full paper (PDF)</a> ·
+    {% if page.code %}
+      <a href="{{ page.code }}">Code on GitHub</a> ·
+    {% endif %}
+    <a href="{{ page.citation.zenodo }}">Zenodo record</a> · DOI
     <a href="https://doi.org/{{ page.citation.doi }}">{{ page.citation.doi }}</a>
   </p>
 </article>

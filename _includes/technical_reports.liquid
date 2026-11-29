@@ -20,6 +20,9 @@
       <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.pdf | relative_url }}" aria-label="Read PDF of {{ report.title | escape }}"
         >PDF</a
       >
+      {% if report.code %}
+        <a class="btn btn-sm btn-outline-primary" href="{{ report.code }}">Code</a>
+      {% endif %}
       <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.zenodo }}">Zenodo</a>
     </div>
   </article>
