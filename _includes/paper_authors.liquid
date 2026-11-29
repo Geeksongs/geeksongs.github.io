@@ -3,11 +3,14 @@
 {%- endcapture -%}
 {%- for author in include.authors -%}
   {%- unless forloop.first %}, {% endunless -%}
+  {%- capture byline -%}
+    {{- author.name | escape -}}
+    {%- if forloop.length == 1 %} (Sole Author){% endif -%}
+  {%- endcapture -%}
   {%- if author.name == site_author -%}
-    <strong class="publication-self">{{ author.name | escape }}</strong>
+    <strong class="publication-self">{{ byline }}</strong>
   {%- else -%}
-    {{ author.name | escape }}
+    {{ byline }}
   {%- endif -%}
-  {%- if forloop.length == 1 %} (Sole Author){% endif -%}
   {%- if include.show_institutions and author.institution %} · {{ author.institution | escape }}{% endif -%}
 {%- endfor -%}
