@@ -15,7 +15,7 @@
       <h3 class="h5 mb-1">
         <a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a>
       </h3>
-      <p class="small mb-1">{{ report.citation.authors | map: 'name' | join: ', ' | escape }} · {{ report.citation.date | date: '%Y' }} · Preprint</p>
+      <p class="small mb-1">{{ report.citation.authors | map: 'name' | join: ', ' | escape }} · {{ report.citation.date | date: '%Y' }}</p>
       <p class="mb-2">{{ report.description | escape }}</p>
       <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.pdf | relative_url }}" aria-label="Read PDF of {{ report.title | escape }}"
         >PDF</a
