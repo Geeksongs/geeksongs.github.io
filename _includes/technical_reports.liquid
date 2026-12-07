@@ -26,26 +26,5 @@
       <a class="btn btn-sm btn-outline-primary" href="{{ report.citation.zenodo }}">Zenodo</a>
     </div>
   </article>
-  {% if forloop.first %}
-    <article class="row align-items-center mb-4">
-      <div class="col-sm-4 col-md-3 mb-2 mb-sm-0">
-        <img
-          class="img-fluid rounded border"
-          src="{{ '/assets/img/weight-space-programming-vla-demo.gif' | relative_url }}"
-          alt="Side-by-side robot rollouts: the edited policy places the bowl on the plate, while the original fails."
-          width="800"
-          height="500"
-          loading="lazy"
-        >
-      </div>
-      <div class="col-sm-8 col-md-9">
-        <h3 class="h5 mb-1">
-          <a href="https://github.com/Geeksongs/Weight-Space-Programming-VLA">Weight-Space Programming for VLAs</a>
-        </h3>
-        <p class="mb-1"><strong class="publication-self">Python Song (Sole Author)</strong> · 2026</p>
-        <p class="mb-2">This project was reposted on X by Amazon VP Brad Porter and followed by Berkeley professor Ken Goldberg.</p>
-        <a class="btn btn-sm btn-outline-primary" href="https://github.com/Geeksongs/Weight-Space-Programming-VLA">Code</a>
-      </div>
-    </article>
-  {% endif %}
+  {%- if forloop.first -%}{%- include technical_report_featured.liquid -%}{%- endif %}
 {% endfor %}
