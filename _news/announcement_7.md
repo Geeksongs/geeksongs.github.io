@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have been invited to give a talk by <strong style="font-weight: 700;">Beijing Academy of Artificial Intelligence (BAAI)</strong>! :tada:
+I have been invited to give a talk by <strong style="font-weight: 700;">Beijing Academy of Artificial Intelligence (<a href="https://www.baai.ac.cn/en/" target="_blank" rel="noopener">BAAI</a>)</strong>! :tada:
